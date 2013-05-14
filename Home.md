@@ -8,7 +8,7 @@ Apply a .dif with
 
 #### Problem
 
-Some values are written often by the program (and therefore also read soon after they are written), f.e. the position in a racing game
+Some variables are written often by the program (and therefore also read soon after they are written), f.e. the position in a racing game
 
 #### Solution
 
