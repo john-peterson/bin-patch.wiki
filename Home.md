@@ -18,5 +18,5 @@ Patch the position update function. This is done in
 
 This is easier in an emulator that allow memory breakpoints, f.e. model3emu, because that allow finding the function.
 
-In ArtMoney setting "Options → General → Freeze time" to the lowest value "1 ms" will write the memory between the time the program write and read it (on finish), f.e. in srally2
+In ArtMoney setting "Options → General → Freeze time" to the lowest value "1 ms" work (because it's often enough to write the memory between the time the program write and read it on finish), f.e. in srally2
 	
