@@ -1,5 +1,7 @@
 ### Apply .dif
 
+Apply a .dif with
+
 	idadif.py xinput1_3.dll xinput1_3.dif
 
 ### Frequently written memory
