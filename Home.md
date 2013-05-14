@@ -22,9 +22,9 @@ This is easier in an emulator that allow memory breakpoints, f.e. model3emu, bec
 
 In ArtMoney setting "Options → General → Freeze time" to the lowest value "1 ms" work, f.e. in srally2, when
 
-* it reads the position (on finish) more than 1 ms after writing it
+* it read the position (on finish) more than 1 ms after writing it
 
 doesn't work when
 
-* it reads the position (on finish) less than 1 ms after writing it
-* it reads the position from a function rather than a variable
+* it read the position (on finish) less than 1 ms after writing it
+* it read the position from a function rather than a variable
