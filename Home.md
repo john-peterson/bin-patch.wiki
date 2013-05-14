@@ -1,7 +1,22 @@
-#### Apply `.dif`
+### Apply .dif
 
 	idadif.py xinput1_3.dll xinput1_3.dif
 
-#### Settings
+### Frequently written memory
+
+#### Problem
+
+Some values are written often by the program, and read immediately after they are written, f.e. the position in a racing game.
+
+#### Solution
+
+Patch the position update function. This is done in
+
+	daytona2
+	scud
+	srally2
+
+This is easier in an emulator that allow memory breakpoints, f.e. model3emu, because that allow finding the function.
+
+In ArtMoney setting "Options -> General -> Freeze time" to the lowest value "1 ms" will write the memory between the time the program write and read it (on finish), f.e. in srally2
 	
-Some patches write to memory that is constantly overwritten by the program (by a function that hasn't been located or hasn't been patched because of complexity), f.e. a position calculator in a racing game. These patches require a low value for `Options -> General -> Freeze time` in `ArtMoney`, it can be as low as `1 ms` without a noticeable performance impact.
