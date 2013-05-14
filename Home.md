@@ -8,7 +8,7 @@ Apply a .dif with
 
 #### Problem
 
-Some values are written often by the program, and read immediately after they are written, f.e. the position in a racing game.
+Some values are written often by the program, and read immediately after they are written, f.e. the position in a racing game
 
 #### Solution
 
@@ -18,7 +18,15 @@ Patch the position update function. This is done in
 	scud
 	srally2
 
-This is easier in an emulator that allow memory breakpoints, f.e. model3emu, because that allow finding the function.
+This is easier in an emulator that allow memory breakpoints, f.e. model3emu, because that allow finding the function
 
-In ArtMoney setting "Options → General → Freeze time" to the lowest value "1 ms" work (because it's often enough to write the memory between the time the program write and read it on finish), f.e. in srally2
-	
+In ArtMoney setting "Options → General → Freeze time" to the lowest value "1 ms" work when
+
+* it reads the position (on finish) more than 1 ms after writing it
+
+f.e. in srally2
+
+doesn't work when
+
+* it reads the position (on finish) less than 1 ms after writing it
+* it reads the position from a function rather than a variable
