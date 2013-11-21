@@ -6,6 +6,8 @@ This information is referenced in
 
 * http://forums.steampowered.com/forums/showthread.php?t=1288744
 * http://forums.anandtech.com/showthread.php?t=2230961
+* http://answers.microsoft.com/en-us/windows/forum/windows_xp-gaming/how-to-disable-force-feedback-in-xbox-360-wireless/6e1e6c86-ee6d-e011-8dfc-68b599b31bf5
+
 
 
 
