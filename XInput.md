@@ -45,7 +45,7 @@ This is useful because
 
 * the games in the topic "Games" don't have an option to disable vibration
 
-* for users that never use vibration it's easier than disable vibration in the game
+* for users that never use vibration it's easier than disabling vibration in the game
 
 
 
