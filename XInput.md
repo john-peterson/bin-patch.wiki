@@ -28,6 +28,18 @@ These games don't have an option to disable vibration
 
 
 
+### Software
+
+The patches are created in IDA with
+
+* IDA View: find a patch location
+* Hex View: placed next to IDA View to show the instruction data that should be changed
+* Edit > Patch program: change code
+* Produce file > Create DIF file...: create .dif file that can be used with idadif.py to apply the change
+
+
+
+
 ### XInput
 
 Vibration is enabled by calling
