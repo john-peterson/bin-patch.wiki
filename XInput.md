@@ -41,7 +41,7 @@ The purpose of the xinput*.dll patches is
 
 This is useful because
 
-* the Xbox gamepad softare don't have an option to disable vibration
+* the Xbox gamepad software don't have an option to disable vibration
 
 * the games in the topic "Games" don't have an option to disable vibration
 
