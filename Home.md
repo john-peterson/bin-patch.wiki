@@ -8,6 +8,7 @@ The columns are
 * original: CRC32 of the original file
 * patched: CRC32 of the patched file
 
+,
 
 	file			original	patched
 	xinput1_3.dll	39d5bf9b	6217d796
