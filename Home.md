@@ -1,3 +1,12 @@
+## Files
+
+This [folder](https://www.dropbox.com/sh/2z5p162ovqtbn17/-w4TX3g-XI/file/bin-patch) contain
+
+* xinput*.dll that's patched with the .dif in this repo
+
+
+
+
 ## Format
 
 Patches are available in thse formats
