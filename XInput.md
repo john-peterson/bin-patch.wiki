@@ -5,7 +5,7 @@
 This information is referenced in
 
 * http://forums.steampowered.com/forums/showthread.php?t=1288744
-* 
+* http://forums.anandtech.com/showthread.php?t=2230961
 
 
 
@@ -16,11 +16,16 @@ The patched xinput*.dll are in the topic [Home > Files](https://github.com/john-
 
 
 
+
 ### Usage
 
 Use the patched xinput*.dll instead of %WinDir%\System32\xinput*.dll by
 
-* placing it in the same dir as the game exe (f.e. Blur.exe)
+* placing it in the same folder as the game exe (f.e. Blur.exe)
+
+* placing it in a %PATH% folder with higher priority than %WinDir%\System32
+
+* overwriting %WinDir%\System32\xinput*.dll
 
 
 
