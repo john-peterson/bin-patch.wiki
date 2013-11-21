@@ -31,6 +31,9 @@ The column names mean
 
 ### Usage
 
+If the game exe is 32 (rather than 64) bit replace "System32" with "SysWOW64" in this topic
+
+
 Use the patched xinput*.dll instead of %WinDir%\System32\xinput*.dll by
 
 * placing it in the same folder as the game exe (f.e. Blur.exe)
