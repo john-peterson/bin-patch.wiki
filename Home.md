@@ -1,8 +1,17 @@
 ## Files
 
-This [folder](https://www.dropbox.com/sh/2z5p162ovqtbn17/-w4TX3g-XI/file/bin-patch) contain
+This [folder](https://www.dropbox.com/sh/2z5p162ovqtbn17/-w4TX3g-XI/file/bin-patch) contain these files that's patched with the .dif in this repo
 
-* xinput*.dll that's patched with the .dif in this repo
+The columns are
+
+* file: filename
+* original: CRC32 of the original file
+* patched: CRC32 of the patched file
+
+
+	file			original	patched
+	xinput1_3.dll	39d5bf9b	6217d796
+	XInput9_1_0.dll	aeb3b49e	34b7de83
 
 
 
@@ -24,9 +33,9 @@ Download idadif with
 	sudo bash -c "curl http://stalkr.net/files/ida/idadif.py > /usr/local/bin/idadif.py"
 	sudo chmod +x /usr/local/bin/idadif.py
 
-	
-	
-	
+
+
+
 ## Apply .dif
 
 Apply a .dif with
@@ -34,7 +43,7 @@ Apply a .dif with
 	idadif.py xinput1_3.dll xinput1_3.dif
 
 
-	
+
 
 ## Frequently written memory
 
