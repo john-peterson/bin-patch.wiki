@@ -29,11 +29,11 @@ Apply a .dif with
 
 ## Frequently written memory
 
-## Problem
+### Problem
 
 Some variables are written often by the program (and therefore also read soon after they are written), f.e. the position in a racing game
 
-## Solution
+### Solution
 
 Patch the position update function. This is done in
 
