@@ -13,9 +13,19 @@ This information is referenced in
 
 ### Files
 
-The patched xinput*.dll are in the topic [Home > Files](https://github.com/john-peterson/bin-patch/wiki#files)
+The folder in the topic [Home > Files](https://github.com/john-peterson/bin-patch/wiki#files) contain these files that's patched with the .dif in this repo
 
+	file			original	patched		bit
+	xinput1_3.dll	39d5bf9b	6217d796	32
+	XInput9_1_0.dll	df3d276d	9f533f12	64
+	XInput9_1_0.dll	aeb3b49e	34b7de83	32
 
+The column names mean
+
+* file: filename
+* original: CRC32 of the original file
+* patched: CRC32 of the patched file
+* bit: bit length
 
 
 
@@ -95,6 +105,17 @@ Removing the jump mean that vibration is never enabled
 
 
 ### XInput9_1_0.dll
+
+#### 64
+
+This jump if vibration should be enabled
+
+	loc_7FF24E41E3C:
+	cmp     [rsp+58h+arg_8], 0
+	jnz     short loc_7FF24E41EAC  
+
+
+#### 32
 
 This jump if vibration should be enabled
 
