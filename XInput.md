@@ -93,6 +93,8 @@ Vibration is enabled by calling
 
 ### xinput1_3.dll
 
+#### 32
+
 This jump if vibration should be enabled
 
 	loc_402CCC:
