@@ -1,16 +1,39 @@
-### Apply .dif
+## Format
+
+Patches are available in thse formats
+
+* `ArtMoney`
+* native emulator format if the emulator has a patch function
+
+
+
+
+## idadif
+
+Download idadif with
+
+	sudo bash -c "curl http://stalkr.net/files/ida/idadif.py > /usr/local/bin/idadif.py"
+	sudo chmod +x /usr/local/bin/idadif.py
+
+	
+	
+	
+## Apply .dif
 
 Apply a .dif with
 
 	idadif.py xinput1_3.dll xinput1_3.dif
 
-### Frequently written memory
 
-#### Problem
+	
+
+## Frequently written memory
+
+## Problem
 
 Some variables are written often by the program (and therefore also read soon after they are written), f.e. the position in a racing game
 
-#### Solution
+## Solution
 
 Patch the position update function. This is done in
 
