@@ -31,7 +31,7 @@ The column names mean
 
 ### Usage
 
-If the game exe is 32 (rather than 64) bit replace "System32" with "SysWOW64" in this topic
+If the game exe is 32 (rather than 64) bit read "System32" as "SysWOW64" in this topic
 
 
 Use the patched xinput*.dll instead of %WinDir%\System32\xinput*.dll by
