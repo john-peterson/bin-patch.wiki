@@ -1,5 +1,30 @@
 ## Vibration
 
+### Reference
+
+This information is referenced in
+
+* http://forums.steampowered.com/forums/showthread.php?t=1288744
+* 
+
+
+
+### Files
+
+The patched xinput*.dll are in the topic [Home > Files](https://github.com/john-peterson/bin-patch/wiki#files)
+
+
+
+
+### Usage
+
+Use the patched xinput*.dll instead of %WinDir%\System32\xinput*.dll by
+
+* placing it in the same dir as the game exe (f.e. Blur.exe)
+
+
+
+
 ### Reason
 
 The purpose of the xinput*.dll patches is
