@@ -17,7 +17,7 @@ The column names mean
 
 ## Format
 
-Patches are available in thse formats
+Patches are available in these formats
 
 * `ArtMoney`
 * native emulator format if the emulator has a patch function
