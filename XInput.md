@@ -15,17 +15,17 @@ This information is referenced in
 
 The folder in the topic [Home > Files](https://github.com/john-peterson/bin-patch/wiki#files) contain these files that's patched with the .dif in this repo
 
-	file			original	patched		bit
-	xinput1_3.dll	39d5bf9b	6217d796	32
-	XInput9_1_0.dll	df3d276d	9f533f12	64
-	XInput9_1_0.dll	aeb3b49e	34b7de83	32
+	file			bit	original	patched
+	xinput1_3.dll	32	39d5bf9b	6217d796
+	XInput9_1_0.dll	64	df3d276d	9f533f12
+	XInput9_1_0.dll	32	aeb3b49e	34b7de83
 
 The column names mean
 
 * file: filename
+* bit: bit length
 * original: CRC32 of the original file
 * patched: CRC32 of the patched file
-* bit: bit length
 
 
 
@@ -91,7 +91,7 @@ The patches are created in IDA with
 The XInput9_1_0.dll patch is tested with the 2010-06 RumbleController DirectX SDK sample build with 7.1\Lib\x64\Xinput.lib from the Windows SDK because despite
 
 	#define XINPUT_USE_9_1_0
-	
+
 at the start of RumbleController.cpp the DirectX SDK Xinput.lib use xinput1_3.dll rather than XInput9_1_0.dll
 
 
@@ -101,9 +101,9 @@ at the start of RumbleController.cpp the DirectX SDK Xinput.lib use xinput1_3.dl
 Vibration is enabled by calling
 
 	DWORD __stdcall XInputSetState(DWORD dwUserIndex, XINPUT_VIBRATION *pVibration)
-	
-	
-	
+
+
+
 
 ### xinput1_3.dll
 
@@ -114,7 +114,7 @@ This jump if vibration should be enabled
 	loc_402CCC:
 	cmp     dword ptr [ebp+pVibration], 0
 	jnz     short loc_402D1B
-	
+
 Removing the jump mean that vibration is never enabled
 
 
@@ -128,7 +128,7 @@ This jump if vibration should be enabled
 
 	loc_7FF24E41E3C:
 	cmp     [rsp+58h+arg_8], 0
-	jnz     short loc_7FF24E41EAC  
+	jnz     short loc_7FF24E41EAC
 
 
 #### 32
