@@ -29,6 +29,7 @@ The column names mean
 
 
 
+
 ### Usage
 
 If the game exe is 32 (rather than 64) bit read "System32" as "SysWOW64" in this topic
@@ -82,6 +83,16 @@ The patches are created in IDA with
 * Edit > Patch program: change code
 * Produce file > Create DIF file...: create .dif file that can be used with idadif.py to apply the change
 
+
+
+
+### Test
+
+The XInput9_1_0.dll patch is tested with the 2010-06 RumbleController DirectX SDK sample build with 7.1\Lib\x64\Xinput.lib from the Windows SDK because despite
+
+	#define XINPUT_USE_9_1_0
+	
+at the start of RumbleController.cpp the DirectX SDK Xinput.lib will use xinput1_3.dll rather than XInput9_1_0.dll
 
 
 
