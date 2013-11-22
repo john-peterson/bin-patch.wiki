@@ -92,7 +92,7 @@ The XInput9_1_0.dll patch is tested with the 2010-06 RumbleController DirectX SD
 
 	#define XINPUT_USE_9_1_0
 	
-at the start of RumbleController.cpp the DirectX SDK Xinput.lib will use xinput1_3.dll rather than XInput9_1_0.dll
+at the start of RumbleController.cpp the DirectX SDK Xinput.lib use xinput1_3.dll rather than XInput9_1_0.dll
 
 
 
