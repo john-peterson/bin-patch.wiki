@@ -1,8 +1,8 @@
 ## Files
 
-This [folder](https://www.dropbox.com/sh/n2s8ifddxgld8zo/AAADsBjG97I7zqrr334cWv_La/file/bin-patch) contain repo files
-	
+The repo files are in
 
+* [file/bin-patch](https://www.dropbox.com/sh/n2s8ifddxgld8zo/AAADsBjG97I7zqrr334cWv_La/file/bin-patch) 
 
 
 ## Format
